@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Fake Presta Shop",
+    "url": "https://prestashop.tesena.com/cs/",
+    "timestamp": "2026-12-17T11:21:27.281033+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "response_time_s": 2.315,
+    "xpath_found": true,
+    "errors": []
+  },
+  {
+    "name": "CV Portal",
+    "url": "https://cv.tesena.com/",
+    "timestamp": "2026-12-17T11:21:29.598277+00:00",
+    "status": "error",
+    "http_status": 403,
+    "response_time_s": 1.182,
+    "xpath_found": false,
+    "errors": [
+      "HTTP status 403 (expected 200)",
+      "XPath element not found: //title[contains(text(),\"CV Portal - Tesena\")]"
+    ]
+  },
+  {
+    "name": "Test Design Helper",
+    "url": "https://testdesign.tesena.com/",
+    "timestamp": "2026-12-17T11:21:30.780906+00:00",
+    "status": "error",
+    "http_status": 403,
+    "response_time_s": 1.683,
+    "xpath_found": false,
+    "errors": [
+      "HTTP status 403 (expected 200)",
+      "XPath element not found: //title[contains(text(),\"Test Design Helper\")]"
+    ]
+  },
+  {
+    "name": "QE Compass",
+    "url": "https://qecompass.tesena.com/",
+    "timestamp": "2026-12-17T11:21:32.464668+00:00",
+    "status": "error",
+    "http_status": 403,
+    "response_time_s": 1.576,
+    "xpath_found": false,
+    "errors": [
+      "HTTP status 403 (expected 200)",
+      "XPath element not found: //title[contains(text(),\"Tesena QE Compass\")]"
+    ]
+  },
+  {
+    "name": "Tesena Quiz",
+    "url": "https://quiz.tesena.com/",
+    "timestamp": "2026-12-17T11:21:34.041467+00:00",
+    "status": "error",
+    "http_status": 403,
+    "response_time_s": 1.159,
+    "xpath_found": false,
+    "errors": [
+      "HTTP status 403 (expected 200)",
+      "XPath element not found: //title[contains(text(),\"Tesena kvíz\")]"
+    ]
+  },
+  {
+    "name": "Skills Matrix",
+    "url": "https://skillsmatrix.tesena.com/",
+    "timestamp": "2026-12-17T11:21:35.201743+00:00",
+    "status": "error",
+    "http_status": 403,
+    "response_time_s": 1.23,
+    "xpath_found": false,
+    "errors": [
+      "HTTP status 403 (expected 200)",
+      "XPath element not found: //title[contains(text(),\"Tesena Skills Matrix\")]"
+    ]
+  },
+  {
+    "name": "Tesena Memo Game",
+    "url": "https://memo.tesena.com/",
+    "timestamp": "2026-12-17T11:21:36.433063+00:00",
+    "status": "error",
+    "http_status": 403,
+    "response_time_s": 1.594,
+    "xpath_found": false,
+    "errors": [
+      "HTTP status 403 (expected 200)",
+      "XPath element not found: //title[contains(text(),\"Tesena Buddy\")]"
+    ]
+  },
+  {
+    "name": "Strom dovedností",
+    "url": "https://skills.tesena.com/",
+    "timestamp": "2026-12-17T11:21:38.028201+00:00",
+    "status": "error",
+    "http_status": 403,
+    "response_time_s": 1.164,
+    "xpath_found": false,
+    "errors": [
+      "HTTP status 403 (expected 200)",
+      "XPath element not found: //title[contains(text(),\"Strom Dovedností\")]"
+    ]
+  }
+]
