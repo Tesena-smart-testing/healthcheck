@@ -2,23 +2,20 @@
   {
     "name": "Fake Presta Shop",
     "url": "https://prestashop.tesena.com/cs/",
-    "timestamp": "2026-12-05T00:24:13.198170+00:00",
-    "status": "error",
-    "http_status": 403,
-    "response_time_s": 1.244,
-    "xpath_found": false,
-    "errors": [
-      "HTTP status 403 (expected 200)",
-      "XPath element not found: //h2[contains(text(),\"Oblíbené produkty\")]"
-    ]
+    "timestamp": "2026-12-19T03:17:05.483404+00:00",
+    "status": "ok",
+    "http_status": 200,
+    "response_time_s": 1.525,
+    "xpath_found": true,
+    "errors": []
   },
   {
     "name": "CV Portal",
     "url": "https://cv.tesena.com/",
-    "timestamp": "2026-12-05T00:24:14.443134+00:00",
+    "timestamp": "2026-12-19T03:17:07.010282+00:00",
     "status": "error",
     "http_status": 403,
-    "response_time_s": 1.146,
+    "response_time_s": 1.083,
     "xpath_found": false,
     "errors": [
       "HTTP status 403 (expected 200)",
@@ -28,10 +25,10 @@
   {
     "name": "Test Design Helper",
     "url": "https://testdesign.tesena.com/",
-    "timestamp": "2026-12-05T00:24:15.589921+00:00",
+    "timestamp": "2026-12-19T03:17:08.094127+00:00",
     "status": "error",
     "http_status": 403,
-    "response_time_s": 1.324,
+    "response_time_s": 0.679,
     "xpath_found": false,
     "errors": [
       "HTTP status 403 (expected 200)",
@@ -41,10 +38,10 @@
   {
     "name": "QE Compass",
     "url": "https://qecompass.tesena.com/",
-    "timestamp": "2026-12-05T00:24:16.914844+00:00",
+    "timestamp": "2026-12-19T03:17:08.774573+00:00",
     "status": "error",
     "http_status": 403,
-    "response_time_s": 1.239,
+    "response_time_s": 0.762,
     "xpath_found": false,
     "errors": [
       "HTTP status 403 (expected 200)",
@@ -54,10 +51,10 @@
   {
     "name": "Tesena Quiz",
     "url": "https://quiz.tesena.com/",
-    "timestamp": "2026-12-05T00:24:18.154300+00:00",
+    "timestamp": "2026-12-19T03:17:09.537830+00:00",
     "status": "error",
     "http_status": 403,
-    "response_time_s": 0.97,
+    "response_time_s": 0.85,
     "xpath_found": false,
     "errors": [
       "HTTP status 403 (expected 200)",
@@ -67,10 +64,10 @@
   {
     "name": "Skills Matrix",
     "url": "https://skillsmatrix.tesena.com/",
-    "timestamp": "2026-12-05T00:24:19.125517+00:00",
+    "timestamp": "2026-12-19T03:17:10.388841+00:00",
     "status": "error",
     "http_status": 403,
-    "response_time_s": 1.073,
+    "response_time_s": 0.74,
     "xpath_found": false,
     "errors": [
       "HTTP status 403 (expected 200)",
@@ -80,10 +77,10 @@
   {
     "name": "Tesena Memo Game",
     "url": "https://memo.tesena.com/",
-    "timestamp": "2026-12-05T00:24:20.199284+00:00",
+    "timestamp": "2026-12-19T03:17:11.129875+00:00",
     "status": "error",
     "http_status": 403,
-    "response_time_s": 1.09,
+    "response_time_s": 0.876,
     "xpath_found": false,
     "errors": [
       "HTTP status 403 (expected 200)",
@@ -93,10 +90,10 @@
   {
     "name": "Strom dovedností",
     "url": "https://skills.tesena.com/",
-    "timestamp": "2026-12-05T00:24:21.289778+00:00",
+    "timestamp": "2026-12-19T03:17:12.007147+00:00",
     "status": "error",
     "http_status": 403,
-    "response_time_s": 1.248,
+    "response_time_s": 0.729,
     "xpath_found": false,
     "errors": [
       "HTTP status 403 (expected 200)",
