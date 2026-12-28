@@ -1,9 +1,7 @@
 name: Healthcheck
 
 on:
-  schedule:
-    # Run every hour
-    - cron: '0 * * * *'
+  # Temporarily disabled automatic runs
   workflow_dispatch:
     inputs:
       test_mode:
